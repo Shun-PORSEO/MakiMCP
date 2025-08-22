@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "maki-graphic-recording-mcp": {
+      "command": "npx",
+      "args": ["maki-graphic-recording-mcp@latest"]
+    }
+  }
+}

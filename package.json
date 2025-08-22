@@ -1,0 +1,29 @@
+{
+  "name": "maki-graphic-recording-mcp",
+  "version": "1.0.0",
+  "description": "MCP server that generates Japanese graphic recording-style infographic prompts and creates HTML files",
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "maki-graphic-recording-mcp": "./build/index.js"
+  },
+  "files": ["build"],
+  "scripts": {
+    "build": "tsc && chmod 755 build/index.js",
+    "prepare": "npm run build",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": ["mcp", "model-context-protocol", "graphic-recording", "infographic", "japanese", "html"],
+  "author": "",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "publishConfig": { "access": "public" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.3",
+    "dotenv": "^17.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "typescript": "^5.9.2"
+  }
+}
